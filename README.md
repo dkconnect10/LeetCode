@@ -83,6 +83,7 @@ This is my Leetcode Problem solving code repo
 | [0344-reverse-string](https://github.com/dkconnect10/LeetCode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/dkconnect10/LeetCode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/dkconnect10/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0402-remove-k-digits](https://github.com/dkconnect10/LeetCode/tree/master/0402-remove-k-digits) |
 | [0412-fizz-buzz](https://github.com/dkconnect10/LeetCode/tree/master/0412-fizz-buzz) |
 | [0451-sort-characters-by-frequency](https://github.com/dkconnect10/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0680-valid-palindrome-ii](https://github.com/dkconnect10/LeetCode/tree/master/0680-valid-palindrome-ii) |
@@ -208,6 +209,7 @@ This is my Leetcode Problem solving code repo
 | [0225-implement-stack-using-queues](https://github.com/dkconnect10/LeetCode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/dkconnect10/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/dkconnect10/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0402-remove-k-digits](https://github.com/dkconnect10/LeetCode/tree/master/0402-remove-k-digits) |
 | [1021-remove-outermost-parentheses](https://github.com/dkconnect10/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dkconnect10/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Heap (Priority Queue)
@@ -385,9 +387,14 @@ This is my Leetcode Problem solving code repo
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/dkconnect10/LeetCode/tree/master/0402-remove-k-digits) |
 | [0680-valid-palindrome-ii](https://github.com/dkconnect10/LeetCode/tree/master/0680-valid-palindrome-ii) |
 ## Primality Test
 |  |
 | ------- |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/dkconnect10/LeetCode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/dkconnect10/LeetCode/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
