@@ -1,7 +1,7 @@
 class Solution:
     def findWords(self, words):
         
-        key = ["qwertyuiop","asdfghjkl","zxcvbnm"]
+        key = [set("qwertyuiop"),set("asdfghjkl"),set("zxcvbnm")]
          
         result = []
         
