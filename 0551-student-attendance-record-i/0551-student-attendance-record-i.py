@@ -16,7 +16,8 @@ class Solution:
                 i=j
                 
                 l = max(cnt,l)
-            i+=1    
+            else:
+                i+=1    
         
         if a <2 and l<3:
             return True
