@@ -5,12 +5,14 @@ class Solution:
         j=len(s)-1
         
         while i<=j:
-            if ((s[i]>="a" and  s[i]<="z") or (s[i]>="A" and  s[i]<="Z")) and ((s[j]>="a" and  s[j]<="z") or (s[j]>="A" and  s[j]<="Z")):
+            if s[i].isalpha() and s[j].isalpha():
                 s[i],s[j]=s[j],s[i]
                 i+=1
                 j-=1
-            elif  not ((s[i]>="a" and  s[i]<="z") or (s[i]>="A" and  s[i]<="Z")):
+            elif not s[i].isalpha():
                 i+=1
             else:
                 j-=1
+                
+                
         return "".join(s)
