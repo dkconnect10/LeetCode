@@ -21,11 +21,4 @@ class Solution:
             else:
                 n.append(j)
                 
-        if len(m)!=len(n):
-            print(m,n)
-            return False
-            
-        for i in range(len(m)):
-            if m[i]!=n[i]:
-                return False
-        return True 
+        return m==n
