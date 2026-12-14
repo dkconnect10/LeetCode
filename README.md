@@ -101,6 +101,7 @@ This is my Leetcode Problem solving code repo
 | [0692-top-k-frequent-words](https://github.com/dkconnect10/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0771-jewels-and-stones](https://github.com/dkconnect10/LeetCode/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/dkconnect10/LeetCode/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/dkconnect10/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/dkconnect10/LeetCode/tree/master/0917-reverse-only-letters) |
 | [1021-remove-outermost-parentheses](https://github.com/dkconnect10/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1268-search-suggestions-system](https://github.com/dkconnect10/LeetCode/tree/master/1268-search-suggestions-system) |
@@ -207,6 +208,7 @@ This is my Leetcode Problem solving code repo
 | [0349-intersection-of-two-arrays](https://github.com/dkconnect10/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0633-sum-of-square-numbers](https://github.com/dkconnect10/LeetCode/tree/master/0633-sum-of-square-numbers) |
 | [0680-valid-palindrome-ii](https://github.com/dkconnect10/LeetCode/tree/master/0680-valid-palindrome-ii) |
+| [0844-backspace-string-compare](https://github.com/dkconnect10/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/dkconnect10/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [0917-reverse-only-letters](https://github.com/dkconnect10/LeetCode/tree/master/0917-reverse-only-letters) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dkconnect10/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -229,6 +231,7 @@ This is my Leetcode Problem solving code repo
 | [0232-implement-queue-using-stacks](https://github.com/dkconnect10/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/dkconnect10/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/dkconnect10/LeetCode/tree/master/0402-remove-k-digits) |
+| [0844-backspace-string-compare](https://github.com/dkconnect10/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/dkconnect10/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dkconnect10/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Heap (Priority Queue)
@@ -303,6 +306,7 @@ This is my Leetcode Problem solving code repo
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/dkconnect10/LeetCode/tree/master/0412-fizz-buzz) |
+| [0844-backspace-string-compare](https://github.com/dkconnect10/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/dkconnect10/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/dkconnect10/LeetCode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2974-minimum-number-game](https://github.com/dkconnect10/LeetCode/tree/master/2974-minimum-number-game) |
