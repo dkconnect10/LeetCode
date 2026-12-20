@@ -1,14 +1,17 @@
 class Solution:
     def kthDistinct(self, arr, k: int) -> str:
-        freq = []
+        freq = {}
         
         for i in arr:
+            freq[i]=freq.get(i,0)+1
             
-            if arr.count(i)==1 and i not in freq:
-                freq.append(i)
-                
-        print(freq)  
+        print(freq) 
         
-        if k<=len(freq):
-            return freq[k-1]
+        for key,val in freq.items():
+            if val==1:
+                k-=1
+                
+                if k==0:
+                    return key
+                    
         return ""
