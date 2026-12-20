@@ -42,6 +42,7 @@ This is my Leetcode Problem solving code repo
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1528-shuffle-string](https://github.com/dkconnect10/LeetCode/tree/master/1528-shuffle-string) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/dkconnect10/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dkconnect10/LeetCode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/dkconnect10/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2540-minimum-common-value](https://github.com/dkconnect10/LeetCode/tree/master/2540-minimum-common-value) |
@@ -77,6 +78,7 @@ This is my Leetcode Problem solving code repo
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/dkconnect10/LeetCode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/dkconnect10/LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dkconnect10/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dkconnect10/LeetCode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2540-minimum-common-value](https://github.com/dkconnect10/LeetCode/tree/master/2540-minimum-common-value) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/dkconnect10/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -118,6 +120,7 @@ This is my Leetcode Problem solving code repo
 | [1528-shuffle-string](https://github.com/dkconnect10/LeetCode/tree/master/1528-shuffle-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dkconnect10/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dkconnect10/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2129-capitalize-the-title](https://github.com/dkconnect10/LeetCode/tree/master/2129-capitalize-the-title) |
 ## Sorting
 |  |
@@ -281,6 +284,7 @@ This is my Leetcode Problem solving code repo
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/dkconnect10/LeetCode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/dkconnect10/LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dkconnect10/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3866-first-unique-even-element](https://github.com/dkconnect10/LeetCode/tree/master/3866-first-unique-even-element) |
 ## Linked List
 |  |
