@@ -79,6 +79,7 @@ This is my Leetcode Problem solving code repo
 | [1189-maximum-number-of-balloons](https://github.com/dkconnect10/LeetCode/tree/master/1189-maximum-number-of-balloons) |
 | [1796-second-largest-digit-in-a-string](https://github.com/dkconnect10/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dkconnect10/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/dkconnect10/LeetCode/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dkconnect10/LeetCode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2540-minimum-common-value](https://github.com/dkconnect10/LeetCode/tree/master/2540-minimum-common-value) |
@@ -122,6 +123,7 @@ This is my Leetcode Problem solving code repo
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dkconnect10/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1796-second-largest-digit-in-a-string](https://github.com/dkconnect10/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dkconnect10/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/dkconnect10/LeetCode/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/dkconnect10/LeetCode/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2129-capitalize-the-title](https://github.com/dkconnect10/LeetCode/tree/master/2129-capitalize-the-title) |
