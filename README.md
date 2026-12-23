@@ -127,6 +127,7 @@ This is my Leetcode Problem solving code repo
 | [1957-delete-characters-to-make-fancy-string](https://github.com/dkconnect10/LeetCode/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2129-capitalize-the-title](https://github.com/dkconnect10/LeetCode/tree/master/2129-capitalize-the-title) |
+| [2278-percentage-of-letter-in-string](https://github.com/dkconnect10/LeetCode/tree/master/2278-percentage-of-letter-in-string) |
 ## Sorting
 |  |
 | ------- |
