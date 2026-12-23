@@ -44,6 +44,7 @@ This is my Leetcode Problem solving code repo
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/dkconnect10/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dkconnect10/LeetCode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2418-sort-the-people](https://github.com/dkconnect10/LeetCode/tree/master/2418-sort-the-people) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/dkconnect10/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2540-minimum-common-value](https://github.com/dkconnect10/LeetCode/tree/master/2540-minimum-common-value) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/dkconnect10/LeetCode/tree/master/2558-take-gifts-from-the-richest-pile) |
@@ -82,6 +83,7 @@ This is my Leetcode Problem solving code repo
 | [1935-maximum-number-of-words-you-can-type](https://github.com/dkconnect10/LeetCode/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dkconnect10/LeetCode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2418-sort-the-people](https://github.com/dkconnect10/LeetCode/tree/master/2418-sort-the-people) |
 | [2540-minimum-common-value](https://github.com/dkconnect10/LeetCode/tree/master/2540-minimum-common-value) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/dkconnect10/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3866-first-unique-even-element](https://github.com/dkconnect10/LeetCode/tree/master/3866-first-unique-even-element) |
@@ -130,6 +132,7 @@ This is my Leetcode Problem solving code repo
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/dkconnect10/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/dkconnect10/LeetCode/tree/master/2129-capitalize-the-title) |
 | [2278-percentage-of-letter-in-string](https://github.com/dkconnect10/LeetCode/tree/master/2278-percentage-of-letter-in-string) |
+| [2418-sort-the-people](https://github.com/dkconnect10/LeetCode/tree/master/2418-sort-the-people) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/dkconnect10/LeetCode/tree/master/2710-remove-trailing-zeros-from-a-string) |
 ## Sorting
 |  |
@@ -151,6 +154,7 @@ This is my Leetcode Problem solving code repo
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dkconnect10/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dkconnect10/LeetCode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
+| [2418-sort-the-people](https://github.com/dkconnect10/LeetCode/tree/master/2418-sort-the-people) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/dkconnect10/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2974-minimum-number-game](https://github.com/dkconnect10/LeetCode/tree/master/2974-minimum-number-game) |
 ## Binary Search
