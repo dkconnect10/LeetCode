@@ -126,6 +126,7 @@ This is my Leetcode Problem solving code repo
 | [1935-maximum-number-of-words-you-can-type](https://github.com/dkconnect10/LeetCode/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/dkconnect10/LeetCode/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/dkconnect10/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/dkconnect10/LeetCode/tree/master/2129-capitalize-the-title) |
 | [2278-percentage-of-letter-in-string](https://github.com/dkconnect10/LeetCode/tree/master/2278-percentage-of-letter-in-string) |
 ## Sorting
