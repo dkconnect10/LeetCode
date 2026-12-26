@@ -126,6 +126,7 @@ This is my Leetcode Problem solving code repo
 | [1528-shuffle-string](https://github.com/dkconnect10/LeetCode/tree/master/1528-shuffle-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/dkconnect10/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1796-second-largest-digit-in-a-string](https://github.com/dkconnect10/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
+| [1859-sorting-the-sentence](https://github.com/dkconnect10/LeetCode/tree/master/1859-sorting-the-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dkconnect10/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/dkconnect10/LeetCode/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/dkconnect10/LeetCode/tree/master/1957-delete-characters-to-make-fancy-string) |
@@ -154,6 +155,7 @@ This is my Leetcode Problem solving code repo
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/dkconnect10/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/dkconnect10/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1859-sorting-the-sentence](https://github.com/dkconnect10/LeetCode/tree/master/1859-sorting-the-sentence) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/dkconnect10/LeetCode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2418-sort-the-people](https://github.com/dkconnect10/LeetCode/tree/master/2418-sort-the-people) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/dkconnect10/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
@@ -458,4 +460,8 @@ This is my Leetcode Problem solving code repo
 |  |
 | ------- |
 | [3477-fruits-into-baskets-ii](https://github.com/dkconnect10/LeetCode/tree/master/3477-fruits-into-baskets-ii) |
+## Bubble Sort
+|  |
+| ------- |
+| [1859-sorting-the-sentence](https://github.com/dkconnect10/LeetCode/tree/master/1859-sorting-the-sentence) |
 <!---LeetCode Topics End-->
