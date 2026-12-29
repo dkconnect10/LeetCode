@@ -32,6 +32,7 @@ This is my Leetcode Problem solving code repo
 | [0692-top-k-frequent-words](https://github.com/dkconnect10/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/dkconnect10/LeetCode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/dkconnect10/LeetCode/tree/master/0875-koko-eating-bananas) |
+| [0944-delete-columns-to-make-sorted](https://github.com/dkconnect10/LeetCode/tree/master/0944-delete-columns-to-make-sorted) |
 | [0973-k-closest-points-to-origin](https://github.com/dkconnect10/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1002-find-common-characters](https://github.com/dkconnect10/LeetCode/tree/master/1002-find-common-characters) |
 | [1046-last-stone-weight](https://github.com/dkconnect10/LeetCode/tree/master/1046-last-stone-weight) |
@@ -116,6 +117,7 @@ This is my Leetcode Problem solving code repo
 | [0796-rotate-string](https://github.com/dkconnect10/LeetCode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/dkconnect10/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0917-reverse-only-letters](https://github.com/dkconnect10/LeetCode/tree/master/0917-reverse-only-letters) |
+| [0944-delete-columns-to-make-sorted](https://github.com/dkconnect10/LeetCode/tree/master/0944-delete-columns-to-make-sorted) |
 | [1002-find-common-characters](https://github.com/dkconnect10/LeetCode/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/dkconnect10/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/dkconnect10/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -466,4 +468,8 @@ This is my Leetcode Problem solving code repo
 |  |
 | ------- |
 | [1859-sorting-the-sentence](https://github.com/dkconnect10/LeetCode/tree/master/1859-sorting-the-sentence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0944-delete-columns-to-make-sorted](https://github.com/dkconnect10/LeetCode/tree/master/0944-delete-columns-to-make-sorted) |
 <!---LeetCode Topics End-->
