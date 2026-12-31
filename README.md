@@ -136,6 +136,7 @@ This is my Leetcode Problem solving code repo
 | [2053-kth-distinct-string-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/dkconnect10/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2129-capitalize-the-title](https://github.com/dkconnect10/LeetCode/tree/master/2129-capitalize-the-title) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/dkconnect10/LeetCode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2278-percentage-of-letter-in-string](https://github.com/dkconnect10/LeetCode/tree/master/2278-percentage-of-letter-in-string) |
 | [2418-sort-the-people](https://github.com/dkconnect10/LeetCode/tree/master/2418-sort-the-people) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/dkconnect10/LeetCode/tree/master/2710-remove-trailing-zeros-from-a-string) |
@@ -189,6 +190,7 @@ This is my Leetcode Problem solving code repo
 | [0219-contains-duplicate-ii](https://github.com/dkconnect10/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/dkconnect10/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/dkconnect10/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/dkconnect10/LeetCode/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Math
 |  |
 | ------- |
@@ -205,6 +207,7 @@ This is my Leetcode Problem solving code repo
 | [0973-k-closest-points-to-origin](https://github.com/dkconnect10/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/dkconnect10/LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/dkconnect10/LeetCode/tree/master/1486-xor-operation-in-an-array) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/dkconnect10/LeetCode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/dkconnect10/LeetCode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Bit Manipulation
 |  |
