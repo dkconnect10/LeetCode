@@ -7,8 +7,7 @@ class Solution:
         for i in s:
             if i=="E":
                 chair+=1
-                if chair>top:
-                    top=chair
+                top = max(top,chair)
             else:
                 chair-=1
                 
