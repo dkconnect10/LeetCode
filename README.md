@@ -140,6 +140,7 @@ This is my Leetcode Problem solving code repo
 | [2278-percentage-of-letter-in-string](https://github.com/dkconnect10/LeetCode/tree/master/2278-percentage-of-letter-in-string) |
 | [2418-sort-the-people](https://github.com/dkconnect10/LeetCode/tree/master/2418-sort-the-people) |
 | [2710-remove-trailing-zeros-from-a-string](https://github.com/dkconnect10/LeetCode/tree/master/2710-remove-trailing-zeros-from-a-string) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/dkconnect10/LeetCode/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 ## Sorting
 |  |
 | ------- |
@@ -351,6 +352,7 @@ This is my Leetcode Problem solving code repo
 | [2500-delete-greatest-value-in-each-row](https://github.com/dkconnect10/LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2558-take-gifts-from-the-richest-pile](https://github.com/dkconnect10/LeetCode/tree/master/2558-take-gifts-from-the-richest-pile) |
 | [2974-minimum-number-game](https://github.com/dkconnect10/LeetCode/tree/master/2974-minimum-number-game) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/dkconnect10/LeetCode/tree/master/3168-minimum-number-of-chairs-in-a-waiting-room) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/dkconnect10/LeetCode/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3477-fruits-into-baskets-ii](https://github.com/dkconnect10/LeetCode/tree/master/3477-fruits-into-baskets-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/dkconnect10/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
